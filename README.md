@@ -21,29 +21,7 @@ Robots keep the tower running, humans move it forward. Robots recycle, build, bu
 
 ![Bolt, Pin, Dot, Patch, Volt and three humans](images/crew.gif)
 
-## Rooms
 
-Every room has its own upgrades. They change visually and have better stats:
-
-![Twelve rooms going through their upgrades](images/rooms-upgrade.gif)
-
-The big ones, the nuclear reactor and the electricity room:
-
-![Nuclear reactor and electricity room in four steps](images/big-rooms.gif)
-
-<details>
-<summary><b>Show all rooms and upgrades side by side</b></summary>
-<br>
-
-![All rooms with all their looks](images/rooms-all.png)
-
-</details>
-
-## The air dome
-
-A garden on top of the tower cleans the air of the whole city. It starts with a few seedlings and ends with one huge old cherry tree. The goal of the game is 100 % clean air.
-
-<p align="center"><img src="images/air-dome.gif" alt="Seven gardens, from seedlings to an old cherry tree"></p>
 
 ## Underground
 
