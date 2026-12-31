@@ -33,9 +33,6 @@ Six ages with 72 levels:
 
 ![The six ages below the tower](images/ages.png)
 
-You are not alone down there:
-
-![A drone and two spiders](images/enemies.gif)
 
 ## How it looks while you play
 
