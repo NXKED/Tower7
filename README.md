@@ -5,7 +5,7 @@
   A few robots wake up in a dead skyscraper. Rebuild the tower, search the ruins below, bring people back and clean the air.
 </p>
 
-<p align="center"><b><a href="https://nxked.github.io/tower-7/">▶ Play in your browser</a></b></p>
+<p align="center"><b><a href="https://nxked.github.io/tower7/">▶ Play in your browser</a></b></p>
 
 <p align="center"><img src="images/day-and-night.gif" alt="One day in the tower, from sunrise to night" width="960"></p>
 
